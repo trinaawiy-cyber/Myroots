@@ -1,0 +1,11 @@
+{
+  "name": "myroots-kanban-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/domain.test.js tests/qa-domain.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
